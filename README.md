@@ -1,6 +1,6 @@
-# IATI Development Projects - Machine Learning Analysis
+# Funded Development Projects - Machine Learning Analysis
 
-A comprehensive machine learning pipeline for analyzing IATI (International Aid Transparency Initiative) development projects using clustering and classification techniques.
+A comprehensive machine learning pipeline for analyzing Funded (International Aid Transparency InitFundedve) development projects using clustering and classification techniques.
 
 ---
 
@@ -13,6 +13,7 @@ This project analyzes **874 funded development projects** from Nepal to:
 3. **Visualize** patterns and relationships in development aid data
 
 ### Dataset Features
+
 - **Project Information**: Title, status, duration
 - **Financial Data**: Total commitments, disbursements
 - **Stakeholders**: Donor agencies, sectors
@@ -23,6 +24,7 @@ This project analyzes **874 funded development projects** from Nepal to:
 ## 🚀 How to Run
 
 ### Prerequisites
+
 ```bash
 # Install required packages
 pip install -r requirements.txt
@@ -31,11 +33,13 @@ pip install -r requirements.txt
 ### Running the Analysis
 
 #### Option 1: Full ML Pipeline
+
 ```bash
 python main.py
 ```
 
 #### Option 2: Research Objectives Analysis
+
 ```bash
 python objective_extractor.py
 ```
@@ -81,17 +85,18 @@ ML/
 
 The main analysis script that performs:
 
-| Step | Description |
-|------|-------------|
-| 1 | **Data Loading** - Load CSV data from `funded_project.csv` |
-| 2 | **EDA** - Exploratory data analysis with visualizations |
-| 3 | **Preprocessing** - Handle missing values, feature engineering |
-| 4 | **Clustering** - K-Means with elbow method for optimal K |
-| 5 | **Classification** - Train Logistic Regression & Random Forest |
-| 6 | **Evaluation** - Accuracy, Precision, Recall, F1, Confusion Matrix |
-| 7 | **Export** - Save all results to `assets/` folder |
+| Step | Description                                                        |
+| ---- | ------------------------------------------------------------------ |
+| 1    | **Data Loading** - Load CSV data from `funded_project.csv`         |
+| 2    | **EDA** - Exploratory data analysis with visualizations            |
+| 3    | **Preprocessing** - Handle missing values, feature engineering     |
+| 4    | **Clustering** - K-Means with elbow method for optimal K           |
+| 5    | **Classification** - Train Logistic Regression & Random Forest     |
+| 6    | **Evaluation** - Accuracy, Precision, Recall, F1, Confusion Matrix |
+| 7    | **Export** - Save all results to `assets/` folder                  |
 
 **Output Files:**
+
 - `elbow_method.png` - Elbow curve for optimal clusters
 - `cluster_visualization.png` - 2D cluster scatter plots
 - `confusion_matrices.png` - Model confusion matrices
@@ -106,38 +111,41 @@ The main analysis script that performs:
 Focused analysis addressing two specific research objectives:
 
 #### **OBJECTIVE 1: Clustering Analysis**
+
 > Cluster projects, donor agencies, and sectors based on funding patterns, contributions, duration, and disbursement efficiency.
 
-| Entity | Clusters | Basis |
-|--------|----------|-------|
-| Projects | 4 | Commitments, disbursements, duration, efficiency |
-| Donor Agencies | 5 | Total funding, avg commitment, project count |
-| Sectors | 4 | Funding volume, project count, efficiency |
+| Entity         | Clusters | Basis                                            |
+| -------------- | -------- | ------------------------------------------------ |
+| Projects       | 4        | Commitments, disbursements, duration, efficiency |
+| Donor Agencies | 5        | Total funding, avg commitment, project count     |
+| Sectors        | 4        | Funding volume, project count, efficiency        |
 
 #### **OBJECTIVE 2: Prediction Analysis**
+
 > Predict key project outcomes using Random Forest classifier.
 
-| Prediction Target | Classes | Accuracy |
-|-------------------|---------|----------|
-| **Funding Level** | High / Medium / Low | ~85% |
-| **Project Status** | Completed / Ongoing / Pipeline | ~70% |
-| **Disbursement Efficiency** | High / Low | ~75% |
+| Prediction Target           | Classes                        | Accuracy |
+| --------------------------- | ------------------------------ | -------- |
+| **Funding Level**           | High / Medium / Low            | ~85%     |
+| **Project Status**          | Completed / Ongoing / Pipeline | ~70%     |
+| **Disbursement Efficiency** | High / Low                     | ~75%     |
 
 **Output Files:**
+
 - `objective_results.txt` - Summary of all findings
 
 ---
 
 ## 📊 Key Features Analyzed
 
-| Feature | Description |
-|---------|-------------|
-| `total_commitments` | Total funding committed to project |
-| `total_disbursements` | Total funding actually disbursed |
-| `disbursement_rate` | Ratio of disbursed to committed funds |
-| `project_duration` | Years from start to end |
-| `num_donors` | Number of donor agencies involved |
-| `num_sectors` | Number of sectors covered |
+| Feature               | Description                           |
+| --------------------- | ------------------------------------- |
+| `total_commitments`   | Total funding committed to project    |
+| `total_disbursements` | Total funding actually disbursed      |
+| `disbursement_rate`   | Ratio of disbursed to committed funds |
+| `project_duration`    | Years from start to end               |
+| `num_donors`          | Number of donor agencies involved     |
+| `num_sectors`         | Number of sectors covered             |
 
 ---
 
@@ -155,6 +163,7 @@ Focused analysis addressing two specific research objectives:
 ## 📈 Sample Results
 
 ### Clustering (Objective 1)
+
 ```
 Project Clusters:
   • Cluster 0: Low-Value / Low Efficiency (234 projects)
@@ -164,6 +173,7 @@ Project Clusters:
 ```
 
 ### Prediction (Objective 2)
+
 ```
 ┌─────────────────────────────────────────────────────────┐
 │  Prediction Target        │  Accuracy  │  F1 Score     │
@@ -178,11 +188,10 @@ Project Clusters:
 
 ## 👥 Author
 
-Machine Learning Analysis Project for IATI Development Data
+Machine Learning Analysis Project for Funded Development Data
 
 ---
 
 ## 📄 License
 
 This project is for educational and research purposes.
-
