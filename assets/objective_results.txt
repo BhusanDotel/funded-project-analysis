@@ -1,0 +1,26 @@
+RESEARCH OBJECTIVES - ANALYSIS RESULTS
+================================================================================
+
+OBJECTIVE 1: CLUSTERING ANALYSIS
+----------------------------------------
+Projects Clustered: 670 into 4 clusters
+Donors Clustered: 48 into 5 clusters
+Sectors Clustered: 22 into 4 clusters
+
+OBJECTIVE 2: PREDICTION ANALYSIS
+----------------------------------------
+
+Funding Level:
+  Accuracy: 100.00%
+  F1 Score: 100.00%
+  Classes: High, Low, Medium
+
+Project Status:
+  Accuracy: 71.64%
+  F1 Score: 69.23%
+  Classes: Completion, Implementation, Pipeline/identification
+
+Disbursement Efficiency:
+  Accuracy: 91.79%
+  F1 Score: 91.78%
+  Classes: High, Low

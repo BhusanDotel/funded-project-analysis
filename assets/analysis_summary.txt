@@ -1,0 +1,27 @@
+
+IATI PROJECT ANALYSIS - SUMMARY REPORT
+================================================================================
+
+CLUSTERING ANALYSIS:
+  • K-Means Clustering Used: YES
+  • Optimal K: 3
+  • Elbow Figure Path: assets/elbow_method.png
+
+CLUSTER DESCRIPTIONS:
+  1. Cluster 0: High-Value Projects with Moderate Disbursement Rate
+  2. Cluster 1: High-Value Projects with High Disbursement Rate
+  3. Cluster 2: Low-Value Projects with High Disbursement Rate
+
+MODEL PERFORMANCE:
+
+  | Model                | Accuracy | Precision | Recall | F1 Score |
+  |----------------------|----------|-----------|--------|----------|
+  | Logistic Regression  | 1.0000   | 1.0000    | 1.0000 | 1.0000   |
+  | Random Forest        | 0.9627   | 0.9635    | 0.9627 | 0.9626   |
+
+VISUALIZATION PATHS:
+  • Confusion Matrix Image: assets/confusion_matrices.png
+  • Feature Importance Image: assets/feature_importance.png
+  • Cluster Visualization: assets/cluster_visualization.png
+
+================================================================================

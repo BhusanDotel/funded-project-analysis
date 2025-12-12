@@ -1,0 +1,10 @@
+Feature,Importance
+total_disbursements,0.31596828985689895
+total_commitments,0.2500878389285688
+disbursement_log,0.18645707164888975
+commitment_log,0.17450304691209947
+project_duration,0.049855491649559144
+disbursement_rate,0.020899677223858607
+status_encoded,0.0022285837801252696
+num_donors,0.0
+num_sectors,0.0
